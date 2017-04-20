@@ -9,4 +9,6 @@ Usability issues:
 1. Feedback for loading
 2. Feedback when saving
 3. Warn users about saving and losing changes.
+4. Close, sign, delete
+
 
