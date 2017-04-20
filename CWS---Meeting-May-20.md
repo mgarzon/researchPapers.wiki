@@ -12,3 +12,9 @@ Usability issues:
 4. Close, sign, delete
 
 
+Features to be added:
+- Add a new version of the report signed
+- Status (signed v1, signedv2)
+
+CREATE NEW VERSION IN FUNCTIONAL SCORE DOC:
+ - 
